@@ -1,0 +1,20 @@
+E:\c# projects\practice\practice\bin\Debug\practice.exe.config
+E:\c# projects\practice\practice\bin\Debug\practice.exe
+E:\c# projects\practice\practice\bin\Debug\practice.pdb
+E:\c# projects\practice\practice\obj\Debug\practice.csproj.AssemblyReference.cache
+E:\c# projects\practice\practice\obj\Debug\practice.csproj.SuggestedBindingRedirects.cache
+E:\c# projects\practice\practice\obj\Debug\practice.frm_cal.resources
+E:\c# projects\practice\practice\obj\Debug\practice.Properties.Resources.resources
+E:\c# projects\practice\practice\obj\Debug\practice.csproj.GenerateResource.cache
+E:\c# projects\practice\practice\obj\Debug\practice.csproj.CoreCompileInputs.cache
+E:\c# projects\practice\practice\obj\Debug\practice.exe
+E:\c# projects\practice\practice\obj\Debug\practice.pdb
+F:\practice\practice\bin\Debug\practice.exe.config
+F:\practice\practice\bin\Debug\practice.exe
+F:\practice\practice\bin\Debug\practice.pdb
+F:\practice\practice\obj\Debug\practice.csprojResolveAssemblyReference.cache
+F:\practice\practice\obj\Debug\practice.frm_cal.resources
+F:\practice\practice\obj\Debug\practice.Properties.Resources.resources
+F:\practice\practice\obj\Debug\practice.csproj.GenerateResource.Cache
+F:\practice\practice\obj\Debug\practice.exe
+F:\practice\practice\obj\Debug\practice.pdb
